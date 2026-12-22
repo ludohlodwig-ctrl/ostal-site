@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ostal Plan + Ostal Tableau, à télécharger gratuitement</title>
+<meta name="description" content="Dessine ta maison en 2D et en 3D, place prises et lumières, et prépare le tableau électrique qui va avec. Gratuit, pour Windows, Mac et Linux.">
+<link rel="icon" type="image/png" href="images/ostal.png">
+<link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+<header class="large entete">
+<a class="marque" href="index.html"><img src="images/ostal.png" alt="" width="52" height="52">Ostal</a>
+<nav aria-label="Menu principal">
+<a href="index.html">Tous les projets</a>
+<a href="#installer">Installer</a>
+<a href="mode-emploi.html">Mode d'emploi</a>
+<a href="#avis">Avis</a>
+</nav>
+</header>
+<main id="contenu">
+<section class="bandeau"><div class="large">
+<div class="pile"><h1>Ostal Plan + Ostal Tableau</h1>
+<p class="intro">Dessine ta maison pièce par pièce, place les prises et les lumières, puis prépare le tableau électrique qui va avec.</p></div>
+<div class="boite">
+<p class="titre-choix" data-choix hidden>Tu es sur quel ordinateur ?</p>
+<div class="choix" role="group" aria-label="Choisir ton système" data-choix hidden><button type="button" data-os="windows">Windows</button><button type="button" data-os="mac">Mac</button><button type="button" data-os="linux">Linux</button></div>
+<a class="bouton" data-telecharger href="telechargements/Ostal-Demo.zip" download>Télécharger<span data-nom-os></span></a>
+<p>Gratuit, moins de 1 Mo, version de démonstration. Le même fichier sert pour Windows, Mac et Linux.</p>
+<p data-mobile hidden><strong>Tu es sur un téléphone ou une tablette.</strong> Ostal s'installe sur un ordinateur : ouvre plutôt cette page là-bas.</p>
+<p>Android, iPhone et iPad : en projet</p>
+<p class="discret" data-compteur hidden></p>
+</div>
+</div></section>
+<section class="large section deux">
+<div><img class="capture" src="images/plan.jpg" alt="Le plan de la maison d'exemple dans Ostal Plan" width="1240" height="780">
+<div class="titre-icone"><img src="images/icone-plan.png" alt=""><h2>Ostal Plan, pour dessiner</h2></div>
+<ul><li>Dessin à la souris, ou en décalquant le scan d'un plan</li><li>Vue de dessus et vue en 3D, avec étages, meubles et toit</li><li>Une surface saisie, et il te propose les dimensions</li><li>Prises, interrupteurs, luminaires et tracé des câbles</li></ul></div>
+<div><img class="capture" src="images/schema.jpg" alt="Le schéma électrique calculé par Ostal Tableau" width="1070" height="860">
+<div class="titre-icone"><img src="images/icone-tableau.png" alt=""><h2>Ostal Tableau, pour l'électricité</h2></div>
+<ul><li>Les protections proposées selon tes appareils</li><li>Monophasé ou triphasé, avec tableaux divisionnaires</li><li>Coffret réseau pour internet et la télé</li><li>Étiquettes et dossier complet en PDF</li></ul></div>
+</section>
+<section class="large" data-bas><div class="prudence"><h2>Avant de toucher à ton installation</h2>
+<p>Ostal Tableau est une aide pour préparer ton projet. Il ne remplace ni la norme NF C 15‑100, ni l'avis d'un électricien, ni le contrôle du Consuel. Fais vérifier ton schéma avant les travaux, et coupe le courant avant toute intervention.</p></div></section>
+<section class="pale"><div class="large section colonnes">
+<div class="pile" id="installer"><h2>Installer</h2>
+<div class="choix" role="group" aria-label="Choisir ton système pour les étapes" data-choix hidden><button type="button" data-os="windows">Windows</button><button type="button" data-os="mac">Mac</button><button type="button" data-os="linux">Linux</button></div>
+<div class="pile" data-systeme="windows"><h3>Sur Windows</h3><ol class="etapes">
+<li><strong>Installe Python</strong>, le moteur gratuit dont Ostal a besoin (version 3.11 ou plus récente). Si tu sautes cette étape, l'installateur d'Ostal te proposera de le faire.<br><a class="bouton clair" href="https://www.python.org/downloads/windows/" target="_blank" rel="noopener noreferrer">Télécharger Python pour Windows</a></li>
+<li><strong>Télécharge le zip d'Ostal et décompresse-le</strong> : clic droit sur le fichier, puis « Extraire tout ».</li>
+<li><strong>Double-clique sur « 1 - Installer (Windows) ».</strong> Compte 1 à 3 minutes, avec internet.</li>
+<li><strong>Double-clique sur « 2 - Lancer Ostal (Windows) ».</strong> Plan et Tableau s'ouvrent dans ton navigateur, mais ils tournent sur ton ordinateur.</li></ol>
+<p class="note">Windows affiche un écran bleu d'avertissement ? C'est courant avec les petits logiciels non signés. Vérifie que ton fichier vient bien de ce site, puis clique sur « Informations complémentaires » et « Exécuter quand même ».</p></div>
+<div class="pile" data-systeme="mac"><h3>Sur Mac</h3><ol class="etapes">
+<li><strong>Installe Python</strong>, le moteur gratuit dont Ostal a besoin (version 3.11 ou plus récente).<br><a class="bouton clair" href="https://www.python.org/downloads/macos/" target="_blank" rel="noopener noreferrer">Télécharger Python pour Mac</a></li>
+<li><strong>Télécharge le zip d'Ostal et décompresse-le</strong> en double-cliquant dessus.</li>
+<li><strong>Double-clique sur « 1 - Installer (Mac) ».</strong> Compte 1 à 3 minutes, avec internet.</li>
+<li><strong>Double-clique sur « 2 - Lancer Ostal (Mac) ».</strong> Plan et Tableau s'ouvrent dans ton navigateur, mais ils tournent sur ton ordinateur.</li></ol>
+<p class="note">Le Mac refuse d'ouvrir le fichier ? C'est courant avec les petits logiciels non signés. Vérifie qu'il vient bien de ce site, puis va dans Réglages Système, « Confidentialité et sécurité », et choisis « Ouvrir quand même ».</p></div>
+<div class="pile" data-systeme="linux"><h3>Sur Linux</h3><ol class="etapes">
+<li><strong>Vérifie Python</strong>, souvent déjà présent. Il faut la version 3.11 ou plus récente, avec le module venv. Sur Debian ou Ubuntu :<code>sudo apt install python3-venv</code><a class="bouton clair" href="https://www.python.org/downloads/" target="_blank" rel="noopener noreferrer">Voir Python pour Linux</a></li>
+<li><strong>Télécharge le zip d'Ostal et décompresse-le</strong>, puis ouvre un terminal dans le dossier.</li>
+<li><strong>Lance l'installation</strong> avec cette commande. Compte 1 à 3 minutes, avec internet. S'il manque quelque chose, elle te dit quoi taper.<code>bash "1 - Installer (Linux).sh"</code></li>
+<li><strong>Cherche « Ostal » dans le menu de tes applications.</strong> Plan et Tableau s'ouvrent dans ton navigateur, mais ils tournent sur ton ordinateur.</li></ol></div>
+</div>
+<div class="pile"><h2>Mode d'emploi</h2><div class="sommaire">
+<a href="mode-emploi.html#dessiner">Dessiner sa première pièce</a><a href="mode-emploi.html#scan">Partir du scan d'un plan</a><a href="mode-emploi.html#prises">Placer les prises et les lumières</a><a href="mode-emploi.html#relier">Relier le plan au tableau</a><a href="mode-emploi.html#sauvegarder">Sauvegarder son projet</a><a href="mode-emploi.html#desinstaller">Arrêter et désinstaller</a></div></div>
+</div></section>
+<section id="avis" class="large section avis-page">
+<div class="pile"><h2>Dis ce que tu en penses</h2>
+<p>Un truc te plaît, ou ne marche pas ? Les bons retours comme les mauvais m'aident à avancer.</p>
+<p>N'écris pas d'informations personnelles dans ton message : il sera visible par les autres.</p>
+<p><a class="bouton" href="https://www.facebook.com/groups/4496485437306300/permalink/4744332495854925/" target="_blank" rel="noopener noreferrer">Donner ton avis sur Facebook</a></p>
+<p>Tu as un compte GitHub ? Tu peux aussi <a href="https://github.com/ludohlodwig-ctrl/ostal-plan-public/issues" target="_blank" rel="noopener noreferrer">signaler un problème sur GitHub</a>.</p></div>
+</section>
+</main>
+<footer class="pied"><div class="large">
+<span>Ostal, logiciels gratuits pour la maison</span>
+<div><a href="confidentialite.html">Confidentialité</a><a href="mentions-legales.html">Mentions légales</a><a href="https://www.facebook.com/groups/4496485437306300/permalink/4744332495854925/" rel="noopener noreferrer">Contact</a></div>
+</div></footer>
+</body>
+</html>
